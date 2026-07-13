@@ -1,0 +1,45 @@
+.nav {
+  display: flex;
+  gap: 4px;
+  padding: 0 40px;
+  background: #101B2A;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+.nav button {
+  position: relative;
+  padding: 15px 18px;
+  border: none;
+  background: none;
+  color: #8494A5;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.16s;
+}
+
+.nav button:hover {
+  color: #C5CFDA;
+}
+
+.nav button.active {
+  color: #FFFFFF;
+}
+
+.nav button.active::after {
+  content: '';
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: #C8961E;
+}
+
+@media (max-width: 640px) {
+  .nav { padding: 0 16px; overflow-x: auto; }
+  .nav button { padding: 14px 12px; white-space: nowrap; }
+}

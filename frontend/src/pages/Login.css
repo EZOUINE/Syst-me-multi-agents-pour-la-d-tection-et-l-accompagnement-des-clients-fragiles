@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: #0B1420;
+}
+
+.login-fond {
+  position: absolute;
+  inset: 0;
+  background-image: url('./awb-tour2.jpg');
+  background-size:cover;
+  background-position: center right;
+  z-index: 0;
+}
+
+.login-voile {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    rgba(11, 20, 32, 0.96) 0%,
+    rgba(11, 20, 32, 0.82) 38%,
+    rgba(11, 20, 32, 0.35) 70%,
+    rgba(11, 20, 32, 0.15) 100%
+  );
+  z-index: 1;
+}
+
+.login-carte {
+  position: relative;
+  z-index: 2;
+  margin-left: 20vw;
+  width: 500px;
+  padding: 36px 34px 34px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.login-marque {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.login-marque img {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.login-marque span {
+  color: #F5F6FA;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.login-titre {
+  color: #FFFFFF;
+  font-size: 27px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  letter-spacing: -0.3px;
+}
+
+.login-titre::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 1px;
+  margin-top: 14px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.login-intro {
+  color: #93A1B0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin: 14px 0 26px;
+}
+
+.champ {
+  margin-bottom: 18px;
+}
+
+.champ label {
+  display: block;
+  color: #C5CFDA;
+  font-size: 12.5px;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+.champ input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.champ input::placeholder {
+  color: #6B7A8A;
+}
+
+.champ input:focus {
+  outline: none;
+  border-color: #C8961E;
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.champ-mdp {
+  position: relative;
+}
+
+.champ-mdp input {
+  padding-right: 42px;
+}
+
+.oeil {
+  position: absolute;
+  right: 12px;
+  top: 32px;
+  background: none;
+  border: none;
+  color: #7C8B9A;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 6px;
+  line-height: 1;
+}
+
+.oeil:hover {
+  color: #C8961E;
+}
+
+.btn-connexion {
+  width: 100%;
+  margin-top: 8px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #E5AF3C 0%, #C8961E 100%);
+  color: #1A2C4E;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.18s, transform 0.12s;
+}
+
+.btn-connexion:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.btn-connexion:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-connexion:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.login-erreur {
+  padding: 10px 13px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border-left: 3px solid #E05C4B;
+  background: rgba(224, 92, 75, 0.12);
+  color: #F0A79C;
+  font-size: 12.5px;
+}
+
+.login-pied {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: #6B7A8A;
+  font-size: 11.5px;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+@media (max-width: 640px) {
+  .login-carte {
+    margin: 0 auto;
+    width: calc(100% - 40px);
+  }
+}

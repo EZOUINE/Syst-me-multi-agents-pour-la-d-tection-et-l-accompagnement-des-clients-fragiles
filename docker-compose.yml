@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: awb_postgres
+    environment:
+      POSTGRES_DB: client_fragile
+      POSTGRES_USER: awb_user
+      POSTGRES_PASSWORD: awb_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: always
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:24.0
+    container_name: awb_keycloak
+    environment:
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
+    ports:
+      - "8080:8080"
+    command: start-dev
+    restart: always
+
+  mailhog:
+    image: mailhog/mailhog:latest
+    container_name: awb_mailhog
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+    restart: always
+    
+volumes:
+  postgres_data:

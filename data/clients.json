@@ -1,0 +1,41 @@
+[
+    {
+        "client_id":"CLI001",
+        "nom": "FADEL",
+        "prenom": "Mohammed",
+        "salaire":7000,
+        "solde": -300,
+        "montant_credits":3500,
+        "compte_epargne":false  
+    },
+
+    {
+        "client_id":"CLI002",
+        "nom": "Alami",
+        "prenom": "Fatima",
+        "salaire":12000,
+        "solde": 0,
+        "montant_credits":4000,
+        "compte_epargne":true  
+    },
+
+    {
+        "client_id":"CLI003",
+        "nom": "KAMMOURI",
+        "prenom": "Hamza",
+        "salaire":6500,
+        "solde": -1000,
+        "montant_credits":2500,
+        "compte_epargne":false  
+    },
+
+    {
+        "client_id":"CLI004",
+        "nom": "HARIR",
+        "prenom": "Zakaria",
+        "salaire":15000,
+        "solde": 3000,
+        "montant_credits":0,
+        "compte_epargne":true  
+    }
+]

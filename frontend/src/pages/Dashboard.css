@@ -1,0 +1,202 @@
+.dashboard {
+  padding: 34px 0 50px;
+  font-family: 'Outfit', system-ui, sans-serif;
+}
+
+.dash-titre {
+  color: #F5F6FA;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 4px;
+  letter-spacing: -0.3px;
+}
+
+.dash-sous-titre {
+  color: #7C8B9A;
+  font-size: 13.5px;
+  margin: 0 0 30px;
+}
+
+/* ── Cartes chiffres ─────────────────────────── */
+.dash-cartes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.carte-stat {
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-left: 3px solid var(--accent);
+}
+
+.carte-stat .valeur {
+  color: #FFFFFF;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.carte-stat .libelle {
+  color: #93A1B0;
+  font-size: 12.5px;
+  letter-spacing: 0.2px;
+}
+
+/* ── Grille des panneaux ─────────────────────── */
+.dash-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.panneau {
+  padding: 24px 26px 22px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.panneau h3 {
+  color: #E8EDF2;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 4px;
+}
+
+.panneau-vide {
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #6B7A8A;
+  font-size: 13.5px;
+  text-align: center;
+}
+
+.panneau-vide strong {
+  color: #93A1B0;
+  font-weight: 500;
+}
+
+/* ── Anneau (camembert SVG) ──────────────────── */
+.anneau {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  margin-top: 6px;
+}
+
+.anneau circle {
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.anneau-chiffre {
+  fill: #FFFFFF;
+  font-size: 22px;
+  font-weight: 600;
+  text-anchor: middle;
+  font-family: 'Outfit', sans-serif;
+}
+
+.anneau-legende {
+  fill: #6B7A8A;
+  font-size: 9px;
+  text-anchor: middle;
+  font-family: 'Outfit', sans-serif;
+}
+
+.legende {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.legende span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #93A1B0;
+  font-size: 12.5px;
+}
+
+.legende i {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  display: block;
+}
+
+.legende b {
+  color: #E8EDF2;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Barres horizontales ─────────────────────── */
+.barres {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 22px 0 4px;
+}
+
+.barre-tete {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 9px;
+}
+
+.barre-tete span {
+  color: #93A1B0;
+  font-size: 13px;
+}
+
+.barre-tete b {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.barre-piste {
+  height: 9px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.barre-remplissage {
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.barres-note {
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  color: #6B7A8A;
+  font-size: 12.5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barre-remplissage,
+  .anneau circle { transition: none; }
+}
+
+@media (max-width: 1000px) {
+  .dash-cartes { grid-template-columns: repeat(2, 1fr); }
+  .dash-grille { grid-template-columns: 1fr; }
+}

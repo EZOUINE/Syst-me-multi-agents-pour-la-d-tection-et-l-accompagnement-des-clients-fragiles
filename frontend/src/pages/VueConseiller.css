@@ -1,0 +1,260 @@
+.conseiller {
+  padding-bottom: 40px;
+}
+
+/* ── Onglets ─────────────────────────────────── */
+.onglets {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 22px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.onglets button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  color: #7C8B9A;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -3px;
+  transition: color 0.16s;
+}
+
+.onglets button:hover { color: #C5CFDA; }
+
+.onglets button.actif {
+  color: #FFFFFF;
+  border-bottom-color: #C8961E;
+}
+
+.onglets button b {
+  min-width: 20px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background: rgba(200, 150, 30, 0.18);
+  color: #E5AF3C;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ── Dossiers ────────────────────────────────── */
+.dossiers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dossier {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.dossier:hover { border-color: rgba(255, 255, 255, 0.13); }
+
+.dossier.ouvert {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(200, 150, 30, 0.3);
+}
+
+.dossier-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  gap: 16px;
+}
+
+.dossier-identite h3 {
+  color: #F5F6FA;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 3px;
+}
+
+.dossier-meta {
+  color: #6B7A8A;
+  font-size: 12px;
+  letter-spacing: 0.2px;
+}
+
+.dossier-droite {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dossier-corps {
+  padding: 4px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 20px;
+  margin: 0 20px;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.dossier-decision {
+  padding-top: 4px;
+}
+
+.motif-archive {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: rgba(192, 57, 43, 0.08);
+  border-left: 3px solid rgba(192, 57, 43, 0.5);
+  color: #C99A93;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ── Pagination ──────────────────────────────── */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 26px;
+}
+
+.pagination button {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: transparent;
+  color: #93A1B0;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.16s, color 0.16s, background 0.16s;
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #F5F6FA;
+}
+
+.pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pagination .page-actif {
+  background: rgba(200, 150, 30, 0.16);
+  border-color: rgba(200, 150, 30, 0.45);
+  color: #E5AF3C;
+  font-weight: 600;
+}
+/* ── Bloc interne (analyse, motif) ───────────── */
+.bloc-interne {
+  padding-left: 14px;
+  border-left: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.bloc-etiquette {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.bloc-etiquette span {
+  color: #93A1B0;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.bloc-etiquette small {
+  color: #5B6B7C;
+  font-size: 11.5px;
+}
+
+/* ── Bloc courrier (document sortant) ────────── */
+.bloc-courrier {
+  border-radius: 10px;
+  border: 1px solid rgba(200, 150, 30, 0.28);
+  background: rgba(200, 150, 30, 0.04);
+  overflow: hidden;
+}
+
+.courrier-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 18px;
+  background: rgba(200, 150, 30, 0.09);
+  border-bottom: 1px solid rgba(200, 150, 30, 0.22);
+}
+
+.courrier-titre {
+  display: block;
+  color: #E5AF3C;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.courrier-entete small {
+  color: #9C8452;
+  font-size: 11.5px;
+}
+
+.courrier-destinataire {
+  color: #C5CFDA;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.bloc-courrier .mail-texte {
+  padding: 20px 22px;
+  margin: 0;
+  color: #C5CFDA;
+}
+.refus-motif select {
+  width: 100%;
+  padding: 11px 13px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #E8EDF2;
+  font-family: inherit;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.espace-conseiller .refus-motif select {
+  background: #FFFFFF;
+  border: 1px solid #D5DCE5;
+  color: #2C3E50;
+}
+
+.refus-avertissement {
+  margin-top: 11px;
+  padding: 10px 13px;
+  border-radius: 7px;
+  background: rgba(200, 150, 30, 0.1);
+  border-left: 3px solid #C8961E;
+  color: #A67C17;
+  font-size: 12.5px;
+  line-height: 1.5;
+}

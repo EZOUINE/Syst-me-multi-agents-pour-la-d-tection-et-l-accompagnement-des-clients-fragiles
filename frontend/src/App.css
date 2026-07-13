@@ -1,0 +1,662 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0B1420;
+  color: #E8EDF2;
+  font-family: 'Outfit', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.main {
+  padding: 34px 40px 60px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* ── Titres de page ──────────────────────────── */
+.liste-clients h2,
+.resultat h2,
+.vue-conseiller h2 {
+  color: #F5F6FA;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin-bottom: 4px;
+}
+
+.sous-titre {
+  color: #7C8B9A;
+  font-size: 13.5px;
+  margin-bottom: 26px;
+}
+
+.liste-clients h2,
+.resultat h2 {
+  margin-bottom: 24px;
+}
+
+/* ── Tableau clients ─────────────────────────── */
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tableau th {
+  background: rgba(255, 255, 255, 0.03);
+  color: #8494A5;
+  padding: 13px 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tableau td {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: #C5CFDA;
+  font-size: 14px;
+}
+
+.tableau tr:last-child td { border-bottom: none; }
+.tableau tbody tr:hover { background: rgba(255, 255, 255, 0.03); }
+
+/* ── Boutons ─────────────────────────────────── */
+.btn-analyser,
+.btn-valider,
+.btn-refuser,
+.btn-voir {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: filter 0.16s, border-color 0.16s, color 0.16s;
+}
+
+.btn-analyser {
+  background: linear-gradient(180deg, #E5AF3C 0%, #C8961E 100%);
+  color: #14202F;
+  font-weight: 600;
+}
+
+.btn-analyser:hover:not(:disabled) { filter: brightness(1.08); }
+
+.btn-analyser:disabled {
+  background: rgba(255, 255, 255, 0.08);
+  color: #6B7A8A;
+  cursor: not-allowed;
+}
+
+.btn-voir {
+  background: transparent;
+  color: #A8B4C0;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.btn-voir:hover {
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #F5F6FA;
+}
+
+.btn-valider {
+  background: rgba(63, 166, 117, 0.16);
+  border: 1px solid rgba(63, 166, 117, 0.4);
+  color: #5FC493;
+}
+
+.btn-valider:hover { background: rgba(63, 166, 117, 0.26); }
+
+.btn-refuser {
+  background: rgba(192, 57, 43, 0.14);
+  border: 1px solid rgba(192, 57, 43, 0.4);
+  color: #E2776A;
+}
+
+.btn-refuser:hover { background: rgba(192, 57, 43, 0.24); }
+
+/* ── Cartes / panneaux ───────────────────────── */
+.section-card,
+.triggers-card,
+.score-card,
+.rapport-card,
+.aucun-rapport {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 24px 26px;
+}
+
+.section-card { margin-bottom: 18px; }
+
+.section-card h3,
+.triggers-card h3,
+.score-card h3 {
+  color: #E8EDF2;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.detail-section h4 {
+  color: #E8EDF2;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.rapport-texte,
+.mail-texte {
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #A8B4C0;
+}
+
+/* ── Score ───────────────────────────────────── */
+.resultat-header {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.score-card { text-align: center; }
+
+.score-cercle {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  border: 5px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.score-valeur {
+  font-size: 30px;
+  font-weight: 600;
+  color: #FFFFFF;
+  font-variant-numeric: tabular-nums;
+}
+
+.score-total {
+  font-size: 11.5px;
+  color: #6B7A8A;
+}
+
+.niveau-badge {
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: #14202F;
+}
+
+/* ── Triggers ────────────────────────────────── */
+.trigger-item {
+  list-style: none;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: rgba(200, 150, 30, 0.09);
+  border-left: 3px solid #C8961E;
+  color: #D9C08A;
+  font-size: 13px;
+}
+
+.triggers-card p { color: #6B7A8A; font-size: 13.5px; }
+
+/* ── Vue conseiller ──────────────────────────── */
+.rapports-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rapport-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.rapport-card-header h3 {
+  color: #F5F6FA;
+  font-size: 15.5px;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+
+.client-id {
+  font-size: 12px;
+  color: #6B7A8A;
+  letter-spacing: 0.3px;
+}
+
+.rapport-date {
+  font-size: 12.5px;
+  color: #6B7A8A;
+  margin-bottom: 16px;
+}
+
+.rapport-actions {
+  display: flex;
+  gap: 9px;
+}
+
+.rapport-details {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.statut-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.statut-valide {
+  background: rgba(63, 166, 117, 0.14);
+  border: 1px solid rgba(63, 166, 117, 0.35);
+  color: #5FC493;
+}
+
+.statut-refuse {
+  background: rgba(192, 57, 43, 0.14);
+  border: 1px solid rgba(192, 57, 43, 0.35);
+  color: #E2776A;
+}
+
+.statut-attente {
+  background: rgba(200, 150, 30, 0.14);
+  border: 1px solid rgba(200, 150, 30, 0.35);
+  color: #E5AF3C;
+}
+
+.aucun-rapport {
+  text-align: center;
+  padding: 64px;
+  color: #6B7A8A;
+  font-size: 14px;
+}
+
+.client-sain {
+  padding: 15px 17px;
+  border-radius: 9px;
+  background: rgba(63, 166, 117, 0.10);
+  border-left: 3px solid #3FA675;
+  color: #7FCCA5;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.message-succes {
+  padding: 13px 18px;
+  margin-bottom: 20px;
+  border-radius: 9px;
+  background: rgba(63, 166, 117, 0.12);
+  border-left: 3px solid #3FA675;
+  color: #7FCCA5;
+  font-size: 13.5px;
+}
+
+/* ── Motif de refus ──────────────────────────── */
+.refus-motif {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  background: rgba(192, 57, 43, 0.07);
+  border: 1px solid rgba(192, 57, 43, 0.22);
+}
+
+.refus-motif label {
+  display: block;
+  color: #E2776A;
+  font-size: 12.5px;
+  font-weight: 500;
+  margin-bottom: 9px;
+}
+
+.refus-motif textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #E8EDF2;
+  font-family: inherit;
+  font-size: 13.5px;
+  resize: vertical;
+}
+
+.refus-motif textarea:focus {
+  outline: none;
+  border-color: #C0392B;
+}
+
+.refus-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 11px;
+}
+
+/* ── Chargement ──────────────────────────────── */
+.resultat-loading,
+.loading {
+  text-align: center;
+  padding: 70px 20px;
+  color: #6B7A8A;
+  font-size: 14px;
+}
+
+.spinner {
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 20px;
+  border: 3px solid rgba(255, 255, 255, 0.09);
+  border-top-color: #C8961E;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner { animation-duration: 3s; }
+}
+
+@media (max-width: 900px) {
+  .main { padding: 24px 18px 40px; }
+  .resultat-header { grid-template-columns: 1fr; }
+}
+.cellule-id {
+  color: #6B7A8A;
+  font-size: 12.5px;
+  letter-spacing: 0.4px;
+}
+
+.cellule-montant {
+  font-variant-numeric: tabular-nums;
+  color: #E8EDF2;
+}
+
+.cellule-action {
+  text-align: right;
+}
+.eval-ligne {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  color: #93A1B0;
+  font-size: 13.5px;
+}
+
+.eval-ligne b {
+  color: #E8EDF2;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.eval-valide { color: #5FC493; }
+.eval-insuffisant { color: #E2776A; }
+
+.eval-commentaire {
+  margin-top: 14px;
+  color: #7C8B9A;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.triggers-card ul {
+  list-style: none;
+}
+/* ── Espace conseiller : mode clair ──────────── */
+/* L'espace admin reste en sombre, aucune regle ne le cible. */
+
+.espace-conseiller {
+  --bleu: #2E6DA4;
+  --bleu-sourd: rgba(46, 109, 164, 0.10);
+  --bleu-bord: rgba(46, 109, 164, 0.35);
+
+  min-height: 100vh;
+  background: #F4F6F9;
+  color: #2C3E50;
+}
+
+/* En-tete */
+.espace-conseiller .header {
+  background: #FFFFFF;
+  border-bottom: 1px solid #E3E8EF;
+  box-shadow: inset 3px 0 0 var(--bleu);
+}
+
+.espace-conseiller .header-left h1 { color: #1A2C4E; }
+.espace-conseiller .header-left p { color: #7F8C9B; }
+
+.espace-conseiller .conseiller-badge {
+  background: var(--bleu-sourd);
+  border: 1px solid var(--bleu-bord);
+  color: var(--bleu);
+}
+
+.espace-conseiller .btn-deconnexion {
+  border: 1px solid #D5DCE5;
+  color: #5A6B7C;
+}
+
+.espace-conseiller .btn-deconnexion:hover {
+  border-color: #A8B6C4;
+  color: #1A2C4E;
+}
+
+/* Titres */
+.espace-conseiller .conseiller h2 { color: #1A2C4E; }
+.espace-conseiller .sous-titre { color: #7F8C9B; }
+
+/* Onglets */
+.espace-conseiller .onglets {
+  border-bottom: 1px solid #E3E8EF;
+}
+
+.espace-conseiller .onglets button { color: #7F8C9B; }
+.espace-conseiller .onglets button:hover { color: #3D4E60; }
+
+.espace-conseiller .onglets button.actif {
+  color: #1A2C4E;
+  border-bottom-color: var(--bleu);
+}
+
+.espace-conseiller .onglets button b {
+  background: var(--bleu-sourd);
+  color: var(--bleu);
+}
+
+/* Dossiers */
+.espace-conseiller .dossier {
+  background: #FFFFFF;
+  border: 1px solid #E3E8EF;
+  box-shadow: 0 1px 3px rgba(26, 44, 78, 0.05);
+}
+
+.espace-conseiller .dossier:hover { border-color: #C7D2DE; }
+
+.espace-conseiller .dossier.ouvert {
+  border-color: var(--bleu-bord);
+  box-shadow: 0 3px 12px rgba(26, 44, 78, 0.08);
+}
+
+.espace-conseiller .dossier-identite h3 { color: #1A2C4E; }
+.espace-conseiller .dossier-meta { color: #93A1B0; }
+.espace-conseiller .dossier-corps { border-top-color: #EDF1F5; }
+
+/* Blocs internes */
+.espace-conseiller .bloc-interne { border-left-color: #D5DCE5; }
+.espace-conseiller .bloc-etiquette span { color: #5A6B7C; }
+.espace-conseiller .bloc-etiquette small { color: #A3AEBA; }
+.espace-conseiller .rapport-texte { color: #3D4E60; }
+
+/* Courrier : garde l'identite AWB */
+.espace-conseiller .bloc-courrier {
+  background: #FDFAF3;
+  border-color: rgba(200, 150, 30, 0.35);
+}
+
+.espace-conseiller .courrier-entete {
+  background: rgba(200, 150, 30, 0.09);
+  border-bottom-color: rgba(200, 150, 30, 0.25);
+}
+
+.espace-conseiller .courrier-titre { color: #A67C17; }
+.espace-conseiller .courrier-entete small { color: #B09456; }
+.espace-conseiller .courrier-destinataire { color: #5A6B7C; }
+.espace-conseiller .bloc-courrier .mail-texte { color: #3D4E60; }
+
+/* Boutons */
+.espace-conseiller .btn-voir {
+  background: #FFFFFF;
+  border: 1px solid #D5DCE5;
+  color: #5A6B7C;
+}
+
+.espace-conseiller .btn-voir:hover {
+  border-color: #A8B6C4;
+  color: #1A2C4E;
+}
+
+.espace-conseiller .btn-valider {
+  background: #27AE60;
+  border: none;
+  color: #FFFFFF;
+}
+
+.espace-conseiller .btn-valider:hover { background: #219653; }
+
+.espace-conseiller .btn-refuser {
+  background: #FFFFFF;
+  border: 1px solid #E5A9A2;
+  color: #C0392B;
+}
+
+.espace-conseiller .btn-refuser:hover {
+  background: #FDF2F1;
+  border-color: #C0392B;
+}
+
+/* Statuts */
+.espace-conseiller .statut-valide {
+  background: #E8F6EE;
+  border: 1px solid #A8DCC0;
+  color: #1E8449;
+}
+
+.espace-conseiller .statut-refuse {
+  background: #FDECEA;
+  border: 1px solid #F0B3AC;
+  color: #C0392B;
+}
+
+.espace-conseiller .statut-attente {
+  background: #FEF6E7;
+  border: 1px solid #EBCF95;
+  color: #A67C17;
+}
+
+/* Messages et etats */
+.espace-conseiller .message-succes {
+  background: #E8F6EE;
+  border-left: 3px solid #27AE60;
+  color: #1E8449;
+}
+
+.espace-conseiller .client-sain {
+  background: #E8F6EE;
+  border-left: 3px solid #27AE60;
+  color: #1E8449;
+}
+
+.espace-conseiller .aucun-rapport {
+  background: #FFFFFF;
+  border: 1px solid #E3E8EF;
+  color: #93A1B0;
+}
+
+.espace-conseiller .motif-archive {
+  background: #FDF2F1;
+  border-left-color: #C0392B;
+  color: #96382C;
+}
+
+/* Motif de refus */
+.espace-conseiller .refus-motif {
+  background: #FDF6F5;
+  border: 1px solid #F0D5D1;
+}
+
+.espace-conseiller .refus-motif label { color: #C0392B; }
+
+.espace-conseiller .refus-motif textarea {
+  background: #FFFFFF;
+  border: 1px solid #D5DCE5;
+  color: #2C3E50;
+}
+
+.espace-conseiller .refus-motif textarea:focus {
+  border-color: #C0392B;
+}
+
+/* Pagination */
+.espace-conseiller .pagination button {
+  background: #FFFFFF;
+  border: 1px solid #D5DCE5;
+  color: #5A6B7C;
+}
+
+.espace-conseiller .pagination button:hover:not(:disabled) {
+  border-color: #A8B6C4;
+  color: #1A2C4E;
+}
+
+.espace-conseiller .pagination .page-actif {
+  background: var(--bleu-sourd);
+  border-color: var(--bleu-bord);
+  color: var(--bleu);
+}
+.espace-conseiller .onglets button:focus {
+  outline: none;
+}
+
+.espace-conseiller .onglets button:focus-visible {
+  outline: 2px solid var(--bleu);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

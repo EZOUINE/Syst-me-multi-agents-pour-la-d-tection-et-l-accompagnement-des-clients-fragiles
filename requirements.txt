@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+langgraph
+chromadb
+mcp
+python-dotenv
+openai

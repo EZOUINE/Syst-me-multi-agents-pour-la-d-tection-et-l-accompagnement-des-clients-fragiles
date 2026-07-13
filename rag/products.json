@@ -1,0 +1,66 @@
+{
+  "solde_negatif": [
+    {"id": "P001", "nom": "Facilité de caisse AWB", "description": "Autorisation de découvert pour couvrir les besoins de trésorerie ponctuels et éviter les rejets de prélèvements"},
+    {"id": "P002", "nom": "Crédit Express", "description": "Crédit consommation rapide avec réponse en moins de 4h via Attijari Mobile pour faire face à une dépense imprévue"}
+  ],
+  "decouvert_recurrent": [
+    {"id": "P003", "nom": "Facilité de caisse AWB", "description": "Ligne de découvert autorisée et encadrée pour gérer les fins de mois difficiles de manière structurée"},
+    {"id": "P004", "nom": "Accompagnement budgétaire", "description": "Conseil personnalisé avec un conseiller pour analyser les dépenses et rétablir l'équilibre du compte"}
+  ],
+  "solde_faible_fin_mois": [
+    {"id": "P005", "nom": "Compte sur carnet", "description": "Compte épargne rémunéré et disponible à tout moment pour constituer une réserve de précaution"},
+    {"id": "P006", "nom": "Pack de gestion AWB", "description": "Pack complet avec carte et services pour mieux gérer et suivre son budget mensuel"}
+  ],
+  "absence_salaire": [
+    {"id": "P007", "nom": "Domiciliation de salaire AWB", "description": "Domiciliation des revenus chez Attijariwafa bank pour bénéficier de conditions préférentielles et de facilités"},
+    {"id": "P008", "nom": "Crédit Express", "description": "Solution de financement rapide pour faire face à une période sans revenu régulier"}
+  ],
+  "domiciliation_transferee": [
+    {"id": "P009", "nom": "Offre de retour domiciliation AWB", "description": "Conditions préférentielles pour redomicilier son salaire chez Attijariwafa bank et bénéficier des avantages associés"},
+    {"id": "P010", "nom": "Pack Rewind AWB", "description": "Pack avantageux pour reconquérir la relation bancaire principale avec services à tarif réduit"}
+  ],
+  "baisse_salaire": [
+    {"id": "P011", "nom": "Rachat de crédits", "description": "Regroupement des crédits en une seule mensualité réduite pour alléger la charge mensuelle en cas de baisse de revenu"},
+    {"id": "P012", "nom": "Report d'échéances", "description": "Possibilité de reporter temporairement les échéances de crédit en cas de difficulté passagère"}
+  ],
+  "credits_impayes": [
+    {"id": "P013", "nom": "Rachat de crédits", "description": "Restructuration et regroupement des crédits en cours pour rétablir la capacité de remboursement"},
+    {"id": "P014", "nom": "Restructuration Wafasalaf", "description": "Rééchelonnement de la dette via Wafasalaf pour adapter les mensualités à la situation réelle du client"}
+  ],
+  "taux_endettement_eleve": [
+    {"id": "P015", "nom": "Rachat de crédits", "description": "Regroupement de tous les crédits hors immobilier en un seul prêt avec une mensualité allégée"},
+    {"id": "P016", "nom": "Report d'échéances", "description": "Aménagement temporaire du calendrier de remboursement pour réduire la pression mensuelle"}
+  ],
+  "multi_credits": [
+    {"id": "P017", "nom": "Rachat de crédits", "description": "Consolidation de plusieurs crédits en un interlocuteur unique et une seule échéance mensuelle simplifiée"},
+    {"id": "P018", "nom": "Accompagnement budgétaire", "description": "Bilan complet des engagements avec un conseiller pour optimiser la gestion de la dette"}
+  ],
+  "absence_epargne": [
+    {"id": "P019", "nom": "Compte sur carnet", "description": "Compte épargne rémunéré sans obligation de durée permettant de constituer une première épargne progressivement"},
+    {"id": "P020", "nom": "Âge d'Or Retraite", "description": "Solution d'épargne retraite flexible avec versements libres pour préparer l'avenir à son rythme"}
+  ],
+  "epargne_transferee": [
+    {"id": "P021", "nom": "Compte à terme AWB", "description": "Placement bloqué rémunéré à taux attractif pour rapatrier et faire fructifier l'épargne chez Attijariwafa bank"},
+    {"id": "P022", "nom": "Offre de rapatriement épargne", "description": "Conditions préférentielles pour ramener l'épargne détenue dans d'autres banques vers AWB"}
+  ],
+  "aucune_capacite_epargne": [
+    {"id": "P023", "nom": "Compte sur carnet à versements programmés", "description": "Épargne automatique par virement permanent d'un petit montant pour épargner sans y penser"},
+    {"id": "P024", "nom": "Accompagnement budgétaire", "description": "Analyse des dépenses avec un conseiller pour dégager une capacité d'épargne même modeste"}
+  ],
+  "retraits_gab_excessifs": [
+    {"id": "P025", "nom": "Pack cartes AWB", "description": "Cartes de paiement pour réduire l'usage d'espèces et mieux tracer les dépenses au quotidien"},
+    {"id": "P026", "nom": "Accompagnement budgétaire", "description": "Conseil pour rationaliser les retraits en espèces et privilégier les paiements tracés"}
+  ],
+  "rejets_prelevements": [
+    {"id": "P027", "nom": "Facilité de caisse AWB", "description": "Ligne de découvert pour éviter les rejets de prélèvements de factures et loyers et les frais associés"},
+    {"id": "P028", "nom": "Report d'échéances", "description": "Aménagement des échéances pour éviter les incidents de paiement récurrents"}
+  ],
+  "frais_bancaires_eleves": [
+    {"id": "P029", "nom": "Pack tarifaire optimisé AWB", "description": "Pack à tarif forfaitaire regroupant les services courants pour réduire les frais bancaires cumulés"},
+    {"id": "P030", "nom": "Simple (néobanque AWB)", "description": "Néobanque 100% mobile d'Attijariwafa bank avec formule gratuite Go à 0 DH pour réduire les frais bancaires de gestion de compte"}
+  ],
+  "incidents_paiement": [
+    {"id": "P031", "nom": "Accompagnement recouvrement amiable", "description": "Prise en charge personnalisée par un conseiller pour régulariser les incidents de paiement et les chèques sans provision"},
+    {"id": "P032", "nom": "Rachat de crédits", "description": "Restructuration globale de la dette pour sortir durablement de la situation d'incidents de paiement"}
+  ]
+}

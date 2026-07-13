@@ -1,0 +1,198 @@
+[
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-05-14 11:05:20"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 80,
+    "niveau_risque": "CRITIQUE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne, taux_endettement_eleve",
+    "date": "2026-05-14 11:05:34"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-05-14 11:05:44"
+  },
+  {
+    "client_id": "CLI002",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "",
+    "date": "2026-05-14 11:26:47"
+  },
+  {
+    "client_id": "CLI002",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "Aucun trigger détecté",
+    "date": "2026-05-14 11:26:56"
+  },
+  {
+    "client_id": "CLI002",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "Tous les triggers ont été vérifiés, le score est cohérent avec les triggers détectés.",
+    "date": "2026-05-14 11:27:14"
+  },
+  {
+    "client_id": "CLI003",
+    "score_fragilite": 40,
+    "niveau_risque": "MODERE",
+    "triggers_detectes": "solde_negatif, manque_epargne",
+    "date": "2026-05-14 11:31:22"
+  },
+  {
+    "client_id": "CLI003",
+    "score_fragilite": 40,
+    "niveau_risque": "MODERE",
+    "triggers_detectes": "solde_negatif, manque_epargne",
+    "date": "2026-05-14 11:41:43"
+  },
+  {
+    "client_id": "CLI004",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "",
+    "date": "2026-05-14 13:40:32"
+  },
+  {
+    "client_id": "CLI002",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "",
+    "date": "2026-05-14 13:43:17"
+  },
+  {
+    "client_id": "CLI002",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "Aucun trigger détecté",
+    "date": "2026-05-14 13:43:26"
+  },
+  {
+    "client_id": "CLI002",
+    "score_fragilite": 0,
+    "niveau_risque": "FAIBLE",
+    "triggers_detectes": "Aucun trigger détecté",
+    "date": "2026-05-14 13:43:35"
+  },
+  {
+    "client_id": "CLI003",
+    "score_fragilite": 40,
+    "niveau_risque": "MODERE",
+    "triggers_detectes": "solde_negatif, manque_epargne",
+    "date": "2026-05-14 13:43:44"
+  },
+  {
+    "client_id": "CLI003",
+    "score_fragilite": 40,
+    "niveau_risque": "MODERE",
+    "triggers_detectes": "solde_negatif, manque_epargne",
+    "date": "2026-05-14 13:47:49"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-05-14 15:45:06"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 80,
+    "niveau_risque": "CRITIQUE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne, taux_endettement_eleve",
+    "date": "2026-05-14 15:45:18"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 80,
+    "niveau_risque": "CRITIQUE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne, taux_endettement_eleve",
+    "date": "2026-05-14 15:45:29"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-04 13:12:29"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "MODERE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-04 13:12:35"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-04 13:12:42"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-04 14:28:26"
+  },
+  {
+    "client_id": "CLI003",
+    "score_fragilite": 40,
+    "niveau_risque": "MODERE",
+    "triggers_detectes": "solde_negatif, manque_epargne",
+    "date": "2026-06-04 14:31:57"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-04 14:36:18"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 80,
+    "niveau_risque": "CRITIQUE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne, taux_endettement_eleve",
+    "date": "2026-06-04 14:36:26"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 80,
+    "niveau_risque": "CRITIQUE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne, taux_endettement_eleve",
+    "date": "2026-06-04 14:36:34"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-26 16:01:02"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-26 16:11:09"
+  },
+  {
+    "client_id": "CLI001",
+    "score_fragilite": 70,
+    "niveau_risque": "ELEVE",
+    "triggers_detectes": "solde_negatif, credits_impayes, manque_epargne",
+    "date": "2026-06-26 16:13:13"
+  }
+]
